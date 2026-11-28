@@ -6,5 +6,5 @@
     "apkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.43-LIGHTWEIGHT.apk",
     "fullApkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.43-LIGHTWEIGHT.apk",
     "fallbackApkUrl":  "https://raw.githubusercontent.com/Cgmu2026/Cgmu-Auto-Patch/main/Android/CGMU-6.5.43-LIGHTWEIGHT.apk",
-    "changelog":  "CGMU Android 6.5.43 (783): GitHub full-asset delivery, ServerVersion 1.04.09 (PC matched), 3 Custom PvP Event Maps (59/61/75), MuHelper Range 1-8 fix, and smooth joystick + launcher fixes."
+    "changelog":  "CGMU Android 6.5.43 (783): Custom Hexagonal Overhead Character Nameplates (1:1 PC parity), Mandatory App Update Gate, SafeZone Combat HUD auto-hide + reveal FX, Half-Screen Dynamic Joystick, 300ms Auto-Potion, and Faster GitHub Launcher asset delivery."
 }
