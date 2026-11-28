@@ -6,5 +6,5 @@
     "apkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.43-LIGHTWEIGHT.apk",
     "fullApkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.43-LIGHTWEIGHT.apk",
     "fallbackApkUrl":  "https://raw.githubusercontent.com/Cgmu2026/Cgmu-Auto-Patch/main/Android/CGMU-6.5.43-LIGHTWEIGHT.apk",
-    "changelog":  "CGMU Android 6.5.43 (783): Custom Hexagonal Overhead Character Nameplates (1:1 PC parity), Mandatory App Update Gate, SafeZone Combat HUD auto-hide + reveal FX, Half-Screen Dynamic Joystick, 300ms Auto-Potion, and Faster GitHub Launcher asset delivery."
+    "changelog":  "CGMU Android 6.5.43 (783): 4.0s Dark Wizard Teleport \u0026 Teleport Party shared cooldown, Custom Hexagonal Overhead Character Nameplates (1:1 PC parity), Mandatory App Update Gate, SafeZone Combat HUD auto-hide + reveal FX, Half-Screen Dynamic Joystick, 300ms Auto-Potion, and Faster GitHub Launcher asset delivery."
 }
