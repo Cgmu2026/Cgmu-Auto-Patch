@@ -5,6 +5,6 @@
     "latestVersionCode":  786,
     "apkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.45-LIGHTWEIGHT.apk",
     "fullApkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.45-LIGHTWEIGHT.apk",
-    "fallbackApkUrl":  "https://raw.githubusercontent.com/Cgmu2026/Cgmu-Auto-Patch/main/Android/CGMU-6.5.45-LIGHTWEIGHT.apk",
-    "changelog":  "CGMU Android 6.5.45 (786): Evil Spirit cast speed = Ice Storm (DW/MG), Guild max members = 20, classic MU nameplate/chat (no hex plaques; guild/ally green; PK name colors; plain overhead chat; target-only panel), Helper/Chat/Buff persistence + Soul Barrier 30m, BK pacing, and GitHub launcher auto-patch."
+    "fallbackApkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/raw/refs/heads/main/Android/CGMU-6.5.45-LIGHTWEIGHT.apk",
+    "changelog":  "CGMU Android 6.5.45 (786): FORCE UPDATE — Evil Spirit=Ice Storm, Guild max 20, classic nameplates/chat, CDN endpoint fix so players receive patches immediately."
 }
