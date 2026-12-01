@@ -1,10 +1,10 @@
 {
     "provider":  "github",
-    "versionName":  "6.5.44",
-    "versionCode":  784,
-    "latestVersionCode":  784,
-    "apkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.44-LIGHTWEIGHT.apk",
-    "fullApkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.44-LIGHTWEIGHT.apk",
-    "fallbackApkUrl":  "https://raw.githubusercontent.com/Cgmu2026/Cgmu-Auto-Patch/main/Android/CGMU-6.5.44-LIGHTWEIGHT.apk",
-    "changelog":  "CGMU Android 6.5.44 (784): Compact Target HUD beside Camera button, swapped top-right Menu \u0026 Hide/Show Map buttons, Hexagonal Overhead Chat Plaques, 4.0s DW Teleport cooldown, Custom Hexagonal Character Nameplates (1:1 PC parity), Mandatory App Update Gate, SafeZone Combat HUD auto-hide + reveal FX, Half-Screen Dynamic Joystick, 300ms Auto-Potion, and Faster GitHub Launcher asset delivery."
+    "versionName":  "6.5.45",
+    "versionCode":  785,
+    "latestVersionCode":  785,
+    "apkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.45-LIGHTWEIGHT.apk",
+    "fullApkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.45-LIGHTWEIGHT.apk",
+    "fallbackApkUrl":  "https://raw.githubusercontent.com/Cgmu2026/Cgmu-Auto-Patch/main/Android/CGMU-6.5.45-LIGHTWEIGHT.apk",
+    "changelog":  "CGMU Android 6.5.45 (785): Evil Spirit cast speed = Ice Storm (DW/MG), Guild max members = 20, classic MU nameplate/chat (no hex plaques; guild/ally green; PK name colors; plain overhead chat; target-only panel), Helper/Chat/Buff persistence + Soul Barrier 30m, BK pacing, and GitHub launcher auto-patch."
 }
