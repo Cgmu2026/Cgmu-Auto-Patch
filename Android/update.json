@@ -6,5 +6,5 @@
     "apkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.45-LIGHTWEIGHT.apk",
     "fullApkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.45-LIGHTWEIGHT.apk",
     "fallbackApkUrl":  "https://raw.githubusercontent.com/Cgmu2026/Cgmu-Auto-Patch/main/Android/CGMU-6.5.45-LIGHTWEIGHT.apk",
-    "changelog":  "CGMU Android 6.5.45 (786): Balanced 75-85% auto render scale (respects EffectsQuality), Evil Spirit cast speed = Ice Storm (DW/MG), Guild max members = 20, classic MU nameplate/chat (guild/ally green; PK name colors; plain overhead chat; target-only panel), Helper/Chat/Buff persistence + Soul Barrier 30m, BK pacing, CDN freshest-pointer fallback, and GitHub launcher auto-patch."
+    "changelog":  "CGMU Android 6.5.45 (786 / engine 790): Restored original CGM skin/mount/wing colors and authored shader effects (fixed solid-black mounts/wings mipmap filter bug and blown-out white armor), synced PC Season 6 attack/magic speed, animation PlaySpeed, BK combo pacing, and floating damage physics 1:1, DW Drag-to-Aim Teleport \u0026 5s Full-Charge Nova in skill slots, lossless FPS optimizations, and fixed XSHOP/Vault client close-packet trigger."
 }
