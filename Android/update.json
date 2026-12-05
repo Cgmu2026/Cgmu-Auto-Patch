@@ -6,5 +6,5 @@
     "apkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.46-LIGHTWEIGHT.apk",
     "fullApkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.46-LIGHTWEIGHT.apk",
     "fallbackApkUrl":  "https://raw.githubusercontent.com/Cgmu2026/Cgmu-Auto-Patch/main/Android/CGMU-6.5.46-LIGHTWEIGHT.apk",
-    "changelog":  "CGMU Android 6.5.46 (787 / engine 804): Updated skill ranges (Fire Slash 4 tiles, Spiral Slash 4 tiles, Cyclone 3 tiles) and fixed Marlon NPC \u0026 Blade Knight Combo Quest (fixed Complete button when Ring of Honor/Dark Stone is in inventory, fixed quest dialog button/Zen/answer layout \u0026 mobile touch hitboxes, improved Marlon tap selection, and enabled instant BK Combo unlock on Quest 3 reward)."
+    "changelog":  "CGMU Android 6.5.46 (787 / engine 805): Fixed Elf Party Buffs in Mu Helper (auto-casts Defense/Damage/Bless/Heal \u0026 Master buffs on all party members based on Party Buffs toggle and Duration setting via direct SendRequestMagic), moved Mu Helper [X] close button to the top-left for easier tapping, and updated IGN \u0026 Guild Name Size presets to Small (default), Medium, Large, and Extra Large scaling both character and guild/alliance names."
 }
