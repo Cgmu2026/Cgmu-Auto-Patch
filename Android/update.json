@@ -6,5 +6,5 @@
     "apkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.46-LIGHTWEIGHT.apk",
     "fullApkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.46-LIGHTWEIGHT.apk",
     "fallbackApkUrl":  "https://raw.githubusercontent.com/Cgmu2026/Cgmu-Auto-Patch/main/Android/CGMU-6.5.46-LIGHTWEIGHT.apk",
-    "changelog":  "CGMU Android 6.5.46 (787 / engine 802): Upgraded Party capacity to 10 players per party with 0xC1/0xC2 packet support for Party List (0x42) and Party HP Info (0x44), added automatic 2-column compact Party HUD and Party Window layouts for 6-10 members, and ensured all 10 party members are covered by Party/Guild/Alliance attack protection and MuHelper buff/heal."
+    "changelog":  "CGMU Android 6.5.46 (787 / engine 803): Synced 10-player Party crash-hardening with PC 1.0.49 \u0026 VPS GameServer (guarded FindCharacterIndex(PartyKey) in CPartyMsgBoxLayout, added phantom empty-slot filtering on 0x42, upper-nibble slot decode on 0xC1/0xC2 0x44 Party Life, and hardened Party index bounds in HUD \u0026 overhead HP rendering)."
 }
