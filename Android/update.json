@@ -6,5 +6,5 @@
     "apkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.46-LIGHTWEIGHT.apk",
     "fullApkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.46-LIGHTWEIGHT.apk",
     "fallbackApkUrl":  "https://raw.githubusercontent.com/Cgmu2026/Cgmu-Auto-Patch/main/Android/CGMU-6.5.46-LIGHTWEIGHT.apk",
-    "changelog":  "CGMU Android 6.5.46 (787 / engine 808): Removed left mini Party HUD overlay \u0026 restored full-width top-left SYSTEM/POST feed with background party sync, compacted top buff icons into a single non-overlapping horizontal row (~13x18), added classic MU bright red overhead HP bars (46x5) for all visible party members in Safe Zones and Combat maps with zero duplicates, added a Quick Party utility icon button below Bag \u0026 Character opening the full Party window, and completed full exclusive CGMU cleanup (zero SPK files/strings in APK, DEX, and native libs)."
+    "changelog":  "CGMU Android 6.5.46 (787 / engine 809): Applied Event List Countdown UI patch (removed Everyday schedule top line, vertically centered live gold countdown using larger font with enlarged clock icon and 68px progress bar in Column 2)."
 }
