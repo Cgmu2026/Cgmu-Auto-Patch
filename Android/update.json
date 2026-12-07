@@ -6,5 +6,5 @@
     "apkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.46-LIGHTWEIGHT.apk",
     "fullApkUrl":  "https://github.com/Cgmu2026/Cgmu-Auto-Patch/releases/download/android-packs-v6.5.40/CGMU-6.5.46-LIGHTWEIGHT.apk",
     "fallbackApkUrl":  "https://raw.githubusercontent.com/Cgmu2026/Cgmu-Auto-Patch/main/Android/CGMU-6.5.46-LIGHTWEIGHT.apk",
-    "changelog":  "CGMU Android 6.5.46 (787 / engine 806): Applied CGM Skin \u0026 Timed Seal/Scroll Expiry Display patch (Visual/Elemental slots 236..248 receive lExpireTime and render exact expiration date/time in VisualSkinPolicy tooltips; timed Seals \u0026 Scrolls preserve bPeriodItem and display actual expiration date/time instead of hiding expiry)."
+    "changelog":  "CGMU Android 6.5.46 (787 / engine 807): Replaced Auto Skill - Interval (ms) dropdown with a 100-500 ms adjustable slider bar with -/+ 1 ms fine-tuning buttons and exact millisecond execution (removed 180 ms floor so 100, 101, 102 ms combo timings work accurately)."
 }
